@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    background-image: url(background.png);
+    font-family: sans-serif;
+}
+.search{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: white;
+    font-size: 30px;
+}
+#search-input{
+    border: none;
+    border-bottom: 1px solid black;
+    font-size: 30px;
+
+}
+#search-button{
+    border-radius: 20px;
+    border: none;
+    padding: 5px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-size: 25px;
+}
+p{
+    font-size: 20px;
+}
+h1{
+    text-transform: capitalize;
+}
+li{
+    font-size: 20px;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    width: 40%;
+}
+#container{
+    width: 100%;
+    height: 500px;
+}
+#pokemonList{
+    display: flex;
+    margin: 20px;
+    width: 30%;
+    height: 60%;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 30px;
+}
+#pokemonInList{
+    width: 100%;
+    height: 10%;
+    border-radius: 20px;
+    border: 3px solid black;
+    padding: 10px;
+    background-color: white;
+}
+#pokemonInList:hover{
+    cursor: pointer;
+}
+#exit{
+    padding: 5px;
+    border: 2px solid rgb(0, 203, 169);
+    border-radius: 10px;
+    width: 40%;
+    font-size: 15px;
+}
+#exit:hover{
+    cursor: pointer;
+}
+#arrows{
+    width: 80%;
+    margin: 20px;
+    border-radius: 30px;
+    padding: 10px;
+    font-size: 20px;
+    color:rgb(0, 203, 169);
+    border: 2px solid rgb(0, 203, 169);
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    box-shadow:  0 0 5px 2px black;
+}
+.arrow{
+    padding: 5px;
+    border: 2px solid rgb(0, 203, 169);
+    color:rgb(0, 203, 169);
+    border-radius: 3px;
+    font-size: 20px;
+}
+#prev:disabled{
+    border-color:#999;
+    color:#999;
+    cursor: default;
+    background: none;
+}
+.items{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin: 10px;
+}
+#container2{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 15px;
+}
+#hp{
+    color: lawngreen;
+    font-size: 15px;
+}
+#attack{
+    color: red;
+    font-size: 15px;
+}
+#defence{
+    color: blue;
+    font-size: 15px;
+}
+#stats{
+    display: flex;
+    gap: 10px;
+}
+#sortMode{
+    display: flex;
+    border: 1px solid black;
+    padding: 2px;
+    border-radius: 10px;
+}
+.changeSortMode{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 15px;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+#sortModes{
+    gap: 10px;
+    padding: 10px;
+    display: flex;
+}
+#orderModes{
+    gap: 10px;
+    padding: 10px;
+    display: flex;
+}
+#orderMode{
+    display: flex;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 2px;
+}
+.filter-div{
+    gap: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#acceptFilter{
+    width: 50%;
+    font-size: 20px;
+    border: 2px solid rgb(0, 110, 255);
+    color: rgb(0, 110, 255);
+    border-radius: 10px;
+    padding: 5px;
+    width: max-content;
+    background-color: white;
+}
+#acceptFilter:hover{
+    cursor: pointer;
+}
+.stats-filter-div{
+    display: flex;
+    gap: 10px;
+}
+.filter-type-div{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border: 1px solid black;
+    padding: 1px;
+}
+.filter-types-div{
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 100px 100px 100px 100px;
+}
+#filter-type-p{
+    color: rgb(0, 110, 255);
+}
+.container1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 60%;
+    gap: 10px;
+}
+.container1-1{
+    display: flex;
+    width: 45%;
+    gap: 10px;
+}
+.input1{
+    width: 60px;
+    height: 22px;
+    font-size: 20px;
+}
+.pokemon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}

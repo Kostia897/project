@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<body>
+    <img src="pngegg.png" width="25%">
+    <div class="changeSortMode">
+        <p><b>Sort By:</b></p>
+        <div id="sortModes">
+            <div id="sortMode">
+                <input type="radio" name="sort" id="id" class="sortInput" value="id" checked>
+                <p>id</p>
+            </div>
+            <div id="sortMode">
+                <input type="radio" name="sort" id="name" class="sortInput" value="name">
+                <p>name</p>
+            </div>
+            <div id="sortMode">
+                <input type="radio" name="sort" id="hp" class="sortInput" value="hp">
+                <p>hp</p>
+            </div>
+            <div id="sortMode">
+                <input type="radio" name="sort" id="attack" class="sortInput" value="attack">
+                <p>attack</p>
+            </div>
+            <div id="sortMode">
+                <input type="radio" name="sort" id="id" class="sortInput" value="defence">
+                <p>defence</p>
+            </div>
+        </div>
+
+
+
+        <p><b>Order:</b></p>
+        <div id="orderModes">
+            <div id="orderMode">
+                <input type="radio" name="order" id="fromSmallest" class="orderInput" value="fromSmallest" checked>
+                <p>from smallest to biggest</p>
+            </div>
+            <div id="orderMode">
+                <input type="radio" name="order" id="fromBiggest" class="orderInput" value="fromBiggest">
+                <p>from biggest to smallest</p>
+            </div>
+        </div>
+
+        
+        <div class="filter-div">
+            <p><b>Filter:</b></p>
+
+
+
+            <input type="text" id="filter">
+            <div class="stats-filter-div">
+                <p id="stats-filter-p">hp from:</p>
+                <input type="range" id="hp-from" min="10" max="250" value="10">
+                <p id="stats-filter-p">hp to:</p>
+                <input type="range" id="hp-to" min="10" max="250" value="250">
+            </div>
+            <div class="stats-filter-div">
+                <p id="stats-filter-p">attack from:</p>
+                <input type="range" id="attack-from" min="5" max="130" value="5">
+                <p id="stats-filter-p">attack to:</p>
+                <input type="range" id="attack-to" min="5" max="130" value="130">
+            </div>
+            <div class="stats-filter-div">
+                <p id="stats-filter-p">defence from:</p>
+                <input type="range" id="defence-from" min="5" max="180" value="5">
+                <p id="stats-filter-p">defence to:</p>
+                <input type="range" id="defence-to" min="5" max="180" value="180">
+            </div>
+
+
+
+            <div class="filter-types-div">
+                <div class="filter-type-div">
+                    <p id="filter-type-p">normal:</p>
+                    <input type="checkbox" checked name="filter-type" value="normal">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">ground:</p>
+                    <input type="checkbox" checked name="filter-type" value="ground">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">steel:</p>
+                    <input type="checkbox" checked name="filter-type" value="steel">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">electric:</p>
+                    <input type="checkbox" checked name="filter-type" value="electric">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">dark:</p>
+                    <input type="checkbox" checked name="filter-type" value="dark">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">fighting:</p>
+                    <input type="checkbox" checked name="filter-type" value="fighting">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">rock:</p>
+                    <input type="checkbox" checked name="filter-type" value="rock">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">fire:</p>
+                    <input type="checkbox" checked name="filter-type" value="fire">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">psychic:</p>
+                    <input type="checkbox" checked name="filter-type" value="psychic">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">fairy:</p>
+                    <input type="checkbox" checked name="filter-type" value="fairy">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">flying:</p>
+                    <input type="checkbox" checked name="filter-type" value="flying">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">bug:</p>
+                    <input type="checkbox" checked name="filter-type" value="bug">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">water:</p>
+                    <input type="checkbox" checked name="filter-type" value="water">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">ice:</p>
+                    <input type="checkbox" checked name="filter-type" value="ice">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">unknown:</p>
+                    <input type="checkbox" checked name="filter-type" value="unknown">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">poison:</p>
+                    <input type="checkbox" checked name="filter-type" value="poison">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">ghost:</p>
+                    <input type="checkbox" checked name="filter-type" value="ghost">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">grass:</p>
+                    <input type="checkbox" checked name="filter-type" value="grass">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">dragon:</p>
+                    <input type="checkbox" checked name="filter-type" value="dragon">
+                </div>
+                <div class="filter-type-div">
+                    <p id="filter-type-p">shadow:</p>
+                    <input type="checkbox" checked name="filter-type" value="shadow">
+                </div>
+            </div>
+
+
+
+            <div class="container1">
+                <div class="container1-1">
+                    <p>min height:</p>
+                    <input class="input1" type="number" id="min-height" value="0" max="88" min="0">
+                </div>
+                <div class="container1-1">
+                    <p>max height:</p>
+                    <input class="input1" type="number" id="max-height" value="88" max="88" min="0">
+                </div>
+                <div class="container1-1">
+                    <p>min weight:</p>
+                    <input class="input1" type="number" id="min-weight" value="0" max="3000" min="0">
+                </div>
+                <div class="container1-1">
+                    <p>max weight:</p>
+                    <input class="input1" type="number" id="max-weight" value="3000" max="3000" min="0">
+                </div>
+            </div>
+            <button id="acceptFilter">Apply filters</button>
+        </div>
+    </div>
+    <div id='container'></div>
+</body>
+<script src='js.js'></script>
+</html>
